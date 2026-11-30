@@ -1,0 +1,6 @@
+# Base de datos y Excel se regeneran con los scripts
+data/
+output/*.xlsx
+__pycache__/
+*.pyc
+
