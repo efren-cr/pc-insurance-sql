@@ -63,6 +63,10 @@ Incurred loss = paid + case reserve. Payments are aggregated per claim *before* 
 
 In a delivery project, each defect would be logged as a bug linked to the user story that owns the rule.
 
+## Guidewire data mapping
+
+[`docs/guidewire_data_mapping.md`](docs/guidewire_data_mapping.md) maps this data model to Guidewire PolicyCenter and ClaimCenter concepts (Account, PolicyPeriod, PolicyChange job, Coverage, Claim, Exposure, Reserve and Payment transactions), with a field-level source-to-target mapping, validation and reconciliation rules, and open questions for the business.
+
 ## Project structure
 
 ```
@@ -74,6 +78,8 @@ pc-insurance-sql/
 │   ├── generate_data.py    # synthetic data generator (seeded)
 │   ├── run_sql.py          # runs queries.sql and prints results
 │   └── analysis.py         # pandas analysis, charts, Excel summary
+├── docs/
+│   └── guidewire_data_mapping.md   # source-to-target mapping to Guidewire
 ├── output/                 # charts
 └── requirements.txt
 ```
